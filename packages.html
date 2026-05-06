@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Travel Packages | WanderLux</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    ✈ Wander<span>Lux</span>
+  </a>
+
+  <div class="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="destinations.html">Destinations</a></li>
+    <li><a href="packages.html" class="active">Packages</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> / Packages
+  </div>
+  <h1>Explore Our Packages</h1>
+  <p>Choose from a wide range of curated travel experiences.</p>
+</section>
+
+<!-- FILTER TABS -->
+<section class="section">
+  <div class="container">
+
+    <div class="filter-tabs">
+      <div class="filter-tab active" data-filter="all">All</div>
+      <div class="filter-tab" data-filter="luxury">Luxury</div>
+      <div class="filter-tab" data-filter="budget">Budget</div>
+      <div class="filter-tab" data-filter="family">Family</div>
+      <div class="filter-tab" data-filter="honeymoon">Honeymoon</div>
+    </div>
+
+    <!-- PACKAGES GRID -->
+    <div class="pkg-grid">
+
+      <!-- PACKAGE 1 -->
+      <div class="pkg-card" data-category="honeymoon">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" />
+        </div>
+        <div class="pkg-body">
+          <h3>Maldives Honeymoon</h3>
+          <p>Romantic getaway with private villas & beach dinner.</p>
+          <ul class="pkg-features">
+            <li>5 Nights Stay</li>
+            <li>All Meals Included</li>
+            <li>Private Pool Villa</li>
+          </ul>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <strong>₹1,20,000</strong><br>
+              <span>per couple</span>
+            </div>
+            <a href="contact.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PACKAGE 2 -->
+      <div class="pkg-card featured" data-category="luxury">
+        <div class="pkg-badge">⭐ Best Seller</div>
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a"/>
+        </div>
+        <div class="pkg-body">
+          <h3>Europe Grand Tour</h3>
+          <p>Explore 10 countries in one luxurious journey.</p>
+          <ul class="pkg-features">
+            <li>10 Nights Tour</li>
+            <li>Flights Included</li>
+            <li>Luxury Hotels</li>
+          </ul>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <strong>₹2,50,000</strong><br>
+              <span>per person</span>
+            </div>
+            <a href="contact.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PACKAGE 3 -->
+      <div class="pkg-card" data-category="budget">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c"/>
+        </div>
+        <div class="pkg-body">
+          <h3>Dubai Budget Trip</h3>
+          <p>Affordable Dubai with desert safari & city tour.</p>
+          <ul class="pkg-features">
+            <li>4 Nights Stay</li>
+            <li>City Tour</li>
+            <li>Desert Safari</li>
+          </ul>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <strong>₹45,000</strong><br>
+              <span>per person</span>
+            </div>
+            <a href="contact.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PACKAGE 4 -->
+      <div class="pkg-card" data-category="family">
+        <div class="pkg-img">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4"/>
+        </div>
+        <div class="pkg-body">
+          <h3>Thailand Family Trip</h3>
+          <p>Perfect family vacation with fun & adventure.</p>
+          <ul class="pkg-features">
+            <li>7 Nights Stay</li>
+            <li>Island Tours</li>
+            <li>Kids Friendly</li>
+          </ul>
+          <div class="pkg-footer">
+            <div class="pkg-price">
+              <strong>₹55,000</strong><br>
+              <span>per person</span>
+            </div>
+            <a href="contact.html" class="btn-book">Book Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Need Help Choosing a Package?</h2>
+  <p>Our experts are ready to guide you for the best experience.</p>
+  <a href="contact.html" class="btn-white">Contact Us</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-bottom">
+    <p>© 2025 WanderLux Travel Agency</p>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="main.js"></script>
+
+</body>
+</html>

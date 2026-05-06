@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Destinations | WanderLux</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a href="index.html" class="nav-logo">
+    ✈ Wander<span>Lux</span>
+  </a>
+
+  <div class="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="destinations.html" class="active">Destinations</a></li>
+    <li><a href="packages.html">Packages</a></li>
+    <li><a href="contact.html" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HEADER -->
+<section class="page-header">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> / Destinations
+  </div>
+  <h1>Explore Destinations</h1>
+  <p>Discover beautiful places around the world curated just for you.</p>
+</section>
+
+<!-- FILTER TABS -->
+<section class="section">
+  <div class="container">
+
+    <div class="filter-tabs">
+      <div class="filter-tab active" data-filter="all">All</div>
+      <div class="filter-tab" data-filter="asia">Asia</div>
+      <div class="filter-tab" data-filter="europe">Europe</div>
+      <div class="filter-tab" data-filter="middleeast">Middle East</div>
+    </div>
+
+    <!-- DESTINATION GRID -->
+    <div class="dest-grid">
+
+      <!-- BALI -->
+      <div class="dest-card fade-up" data-category="asia">
+        <div class="dest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80" />
+          <div class="dest-badge">🔥 Trending</div>
+        </div>
+        <div class="dest-info">
+          <h3>Bali, Indonesia</h3>
+          <p>Tropical paradise with temples and beaches.</p>
+          <div class="dest-meta">
+            <span class="dest-price">₹45,999</span>
+            <span class="dest-rating">★★★★★</span>
+            <span class="dest-duration">5 Nights</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PARIS -->
+      <div class="dest-card fade-up" data-category="europe">
+        <div class="dest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=600&q=80"/>
+          <div class="dest-badge">🏆 Best Seller</div>
+        </div>
+        <div class="dest-info">
+          <h3>Paris, France</h3>
+          <p>The city of love and iconic landmarks.</p>
+          <div class="dest-meta">
+            <span class="dest-price">₹89,999</span>
+            <span class="dest-rating">★★★★★</span>
+            <span class="dest-duration">7 Nights</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- DUBAI -->
+      <div class="dest-card fade-up" data-category="middleeast">
+        <div class="dest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80"/>
+          <div class="dest-badge">✨ Luxury</div>
+        </div>
+        <div class="dest-info">
+          <h3>Dubai, UAE</h3>
+          <p>Modern luxury meets desert adventure.</p>
+          <div class="dest-meta">
+            <span class="dest-price">₹65,000</span>
+            <span class="dest-rating">★★★★★</span>
+            <span class="dest-duration">4 Nights</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- MALDIVES -->
+      <div class="dest-card fade-up" data-category="asia">
+        <div class="dest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=80"/>
+          <div class="dest-badge">💎 Premium</div>
+        </div>
+        <div class="dest-info">
+          <h3>Maldives</h3>
+          <p>Crystal clear water and luxury villas.</p>
+          <div class="dest-meta">
+            <span class="dest-price">₹1,20,000</span>
+            <span class="dest-rating">★★★★★</span>
+            <span class="dest-duration">5 Nights</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- SWITZERLAND -->
+      <div class="dest-card fade-up" data-category="europe">
+        <div class="dest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&q=80"/>
+          <div class="dest-badge">❄️ Scenic</div>
+        </div>
+        <div class="dest-info">
+          <h3>Switzerland</h3>
+          <p>Snowy mountains and breathtaking views.</p>
+          <div class="dest-meta">
+            <span class="dest-price">₹1,50,000</span>
+            <span class="dest-rating">★★★★★</span>
+            <span class="dest-duration">6 Nights</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- THAILAND -->
+      <div class="dest-card fade-up" data-category="asia">
+        <div class="dest-img-wrap">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80"/>
+          <div class="dest-badge">🎉 Popular</div>
+        </div>
+        <div class="dest-info">
+          <h3>Thailand</h3>
+          <p>Beaches, nightlife, and culture combined.</p>
+          <div class="dest-meta">
+            <span class="dest-price">₹55,000</span>
+            <span class="dest-rating">★★★★★</span>
+            <span class="dest-duration">7 Nights</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <h2>Ready to Travel?</h2>
+  <p>Book your dream destination with WanderLux today.</p>
+  <a href="contact.html" class="btn-white">Enquire Now</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-bottom">
+    <p>© 2025 WanderLux Travel Agency</p>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="main.js"></script>
+
+</body>
+</html>
